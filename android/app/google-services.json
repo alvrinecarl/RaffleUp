@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088608464125",
+    "project_id": "raffleup-b847d",
+    "storage_bucket": "raffleup-b847d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088608464125:android:7b0824db6bb1007f6b6294",
+        "android_client_info": {
+          "package_name": "com.example.raffleup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPPhqkIJu-lkTJMfEUz0JVHZmussuQP4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
